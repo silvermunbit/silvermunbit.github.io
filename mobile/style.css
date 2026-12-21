@@ -492,6 +492,9 @@ b span.grayNew {
 .column-headers-background, .row-header, .freezebar-vertical-handle, .row-headers-background, .freezebar-cell, .freezebar-horizontal-handle {
 	display: none;
 }
+.waffle tr th {
+	display: none;
+}
 .ritz td {
 	background: #111;
 }
